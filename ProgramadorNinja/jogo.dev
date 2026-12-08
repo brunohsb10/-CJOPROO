@@ -1,7 +1,7 @@
 [Project]
 filename = jogo.dev
 name = jogo
-UnitCount = 10
+UnitCount = 9
 Type = 1
 Ver = 3
 Includes = 
@@ -44,20 +44,7 @@ UseUTF8 = 1
 
 
 [Unit1]
-FileName = ../ZeroVisual.h
-Folder = Cabeçalhos
-Compile = 0
-Link = 0
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = UTF-8
-CompileCpp = 0
-
-
-[Unit2]
-FileName = ../Game.h
+FileName = Game.h
 Folder = Cabeçalhos
 Compile = 0
 Link = 0
@@ -69,10 +56,23 @@ RealEncoding = ASCII
 CompileCpp = 0
 
 
+[Unit2]
+FileName = ZeroVisual.h
+Folder = Cabeçalhos
+Compile = 0
+Link = 0
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = UTF-8
+CompileCpp = 0
+
+
 [Unit3]
-FileName = ../assets/sounds/explosion.wav
-CompileCpp = 1
-Folder = Outros
+FileName = Numero.h
+CompileCpp = 0
+Folder = Cabeçalhos
 Compile = 0
 Link = 0
 Priority = 1000
@@ -103,20 +103,7 @@ SyncProduct = 1
 
 
 [Unit4]
-FileName = ../Numero.cpp
-Folder = Arquivos fontes
-Compile = 1
-Link = 1
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = ASCII
-CompileCpp = 1
-
-
-[Unit5]
-FileName = ../Player.cpp
+FileName = Player.cpp
 Folder = Arquivos fontes
 Compile = 1
 Link = 1
@@ -128,9 +115,8 @@ RealEncoding = UTF-8
 CompileCpp = 1
 
 
-[Unit6]
-FileName = explosion.png
-CompileCpp = 1
+[Unit5]
+FileName = assets/sounds/explosion.wav
 Folder = Outros
 Compile = 0
 Link = 0
@@ -139,27 +125,41 @@ OverrideBuildCmd = 0
 BuildCmd = 
 FileEncoding = PROJECT
 RealEncoding = ASCII
+CompileCpp = 1
+
+
+[Unit6]
+FileName = Game.cpp
+CompileCpp = 1
+Folder = Arquivos fontes
+Compile = 1
+Link = 1
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = ASCII
 
 
 [Unit7]
-FileName = ../Player.h
-Folder = Cabeçalhos
-Compile = 0
-Link = 0
+FileName = app.cpp
+Folder = Arquivos fontes
+Compile = 1
+Link = 1
 Priority = 1000
 OverrideBuildCmd = 0
 BuildCmd = 
 FileEncoding = PROJECT
 RealEncoding = UTF-8
-CompileCpp = 0
+CompileCpp = 1
 
 
 [Unit8]
-FileName = ../Numero.h
-CompileCpp = 0
-Folder = Cabeçalhos
-Compile = 0
-Link = 0
+FileName = Numero.cpp
+CompileCpp = 1
+Folder = Arquivos fontes
+Compile = 1
+Link = 1
 Priority = 1000
 OverrideBuildCmd = 0
 BuildCmd = 
@@ -168,7 +168,20 @@ RealEncoding = ASCII
 
 
 [Unit9]
-FileName = ../app.cpp
+FileName = Player.h
+CompileCpp = 0
+Folder = Cabeçalhos
+Compile = 0
+Link = 0
+Priority = 1000
+OverrideBuildCmd = 0
+BuildCmd = 
+FileEncoding = PROJECT
+RealEncoding = UTF-8
+
+
+[Unit10]
+FileName = app.cpp
 CompileCpp = 1
 Folder = Arquivos fontes
 Compile = 1
@@ -180,21 +193,8 @@ FileEncoding = PROJECT
 RealEncoding = UTF-8
 
 
-[Unit10]
-FileName = ../Game.cpp
-CompileCpp = 1
-Folder = Arquivos fontes
-Compile = 1
-Link = 1
-Priority = 1000
-OverrideBuildCmd = 0
-BuildCmd = 
-FileEncoding = PROJECT
-RealEncoding = ASCII
-
-
 [Unit11]
-FileName = ../Player.cpp
+FileName = Player.cpp
 CompileCpp = 1
 Folder = Arquivos fontes
 Compile = 1
@@ -207,7 +207,7 @@ RealEncoding = UTF-8
 
 
 [Unit12]
-FileName = ../assets/sounds/explosion.wav
+FileName = /assets/sounds/explosion.wav
 CompileCpp = 1
 Folder = Outros
 Compile = 0
@@ -220,7 +220,7 @@ RealEncoding =
 
 
 [Unit13]
-FileName = ../assets/sounds/explosion.wav
+FileName = /assets/sounds/explosion.wav
 Folder = Outros
 Compile = 0
 Link = 0
